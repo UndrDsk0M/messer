@@ -19,3 +19,6 @@ have 3 methods
 # create so much text in the files
 ![image](https://github.com/user-attachments/assets/3d360ee5-920a-4e36-95e4-a9e2ca04804d)
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
